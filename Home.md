@@ -4,7 +4,7 @@
 
 Information and details to help you getting to know eShopOnContainers from these points of view:
 
-- [Application UI](Explore-the-application)
+- [Application UI](Explore‐the‐application)
 
 ## Deployment
 
