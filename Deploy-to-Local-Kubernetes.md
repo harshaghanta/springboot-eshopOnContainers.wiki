@@ -37,7 +37,8 @@ Go to the deploy/k8s/helm folder in your local copy of the springboot-eshopOnCon
 To install all of the services use the wrapper chart `eshop` and run the below command. 
 
 ```
-helm install eshop-release --create-namespace --namespace eshopns --set "ingress.hosts=localhost" --values app.yaml --values inf.yaml --set app.name=eshopapp --set inf.k8s.dns=localhost eshop
+helm install eshop-release --create-namespace --namespace eshopns --set "ingress.hosts=localhost" \
+--values app.yaml --values inf.yaml --set app.name=eshopapp --set inf.k8s.dns=localhost eshop
 ```
 
 For uninstallation run the below command.
